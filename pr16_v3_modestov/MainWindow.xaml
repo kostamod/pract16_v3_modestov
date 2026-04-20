@@ -1,0 +1,49 @@
+﻿<Window x:Class="pr16_v3_modestov.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pr16_v3_modestov"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+   
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <StackPanel Margin="0,0,10,0">
+                <Label Content="Фамилия студента:"/>
+                <TextBox x:Name="txtLastName" Width="150"/>
+            </StackPanel>
+            <StackPanel Margin="0,0,10,0">
+                <Label Content="Группа:"/>
+                <ComboBox x:Name="cbGroups" Width="100"/>
+            </StackPanel>
+            <Button Content="Добавить" Click="AddStudent_Click" VerticalAlignment="Bottom" Padding="10,2"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+            <Label Content="Поиск (Фамилия):"/>
+            <TextBox x:Name="txtSearch" Width="150" TextChanged="TxtSearch_TextChanged"/>
+            <Button Content="Сортировать по фамилии" Click="SortByName_Click" Margin="10,0,0,0"/>
+            <Button Content="Сортировать по группе" Click="SortByGroup_Click" Margin="5,0,0,0"/>
+        </StackPanel>
+
+        <DataGrid x:Name="dgStudents" Grid.Row="2" AutoGenerateColumns="False" CanUserAddRows="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Фамилия" Binding="{Binding Name}" Width="*"/>
+                <DataGridTextColumn Header="Группа" Binding="{Binding Group}" Width="100"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Удалить выбранного" Click="DeleteStudent_Click" Margin="0,0,5,0"/>
+            <Button Content="Экспорт в CSV" Click="ExportCSV_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

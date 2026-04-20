@@ -1,0 +1,15 @@
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\bin\Debug\pr16_v3_modestov.exe.config
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\bin\Debug\pr16_v3_modestov.exe
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\bin\Debug\pr16_v3_modestov.pdb
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\pr16_v3_modestov.csproj.AssemblyReference.cache
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\MainWindow.g.cs
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\App.g.cs
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\pr16_v3_modestov_MarkupCompile.cache
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\pr16_v3_modestov_MarkupCompile.lref
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\MainWindow.baml
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\pr16_v3_modestov.g.resources
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\pr16_v3_modestov.Properties.Resources.resources
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\pr16_v3_modestov.csproj.GenerateResource.cache
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\pr16_v3_modestov.csproj.CoreCompileInputs.cache
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\pr16_v3_modestov.exe
+C:\Users\305-9\source\repos\pr16_v3_modestov\pr16_v3_modestov\obj\Debug\pr16_v3_modestov.pdb
